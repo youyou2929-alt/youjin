@@ -1,0 +1,15 @@
+{
+  "name": "강남세움복지관 개인정보 동의서",
+  "short_name": "동의서",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e8eaed",
+  "theme_color": "#1f4fa8",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
